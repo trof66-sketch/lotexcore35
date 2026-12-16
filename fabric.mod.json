@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "lotexcore",
+  "version": "${version}",
+  "name": "LotexCore",
+  "description": "LotexCore — визуальный клиент для Minecraft. Меню на Right Shift.",
+  "authors": ["LotexCore"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.lotexcore.LotexCore"] },
+  "mixins": ["lotexcore.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
